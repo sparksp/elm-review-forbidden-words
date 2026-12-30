@@ -1001,12 +1001,12 @@ glob@^11.0.0:
     package-json-from-dist "^1.0.0"
     path-scurry "^2.0.0"
 
-glob@^15.0.15:
-  version "15.0.15"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.15.tgz#04196c3bb5046373f195d47bf348ff5f7904e4fe"
-  integrity sha512-pCsvw1D5SH+xXpdQlJvTeWpC7KaiRK0B5odOKqhtRa5UgOOWlsfdT62vjwNqALiNhRpsy9EY9WhlkTmdtE2lZg==
+glob@^15.0.16:
+  version "15.0.16"
+  resolved "https://registry.yarnpkg.com/glob/-/glob-15.0.16.tgz#4dcdf1bafc23d24c1ecc1c12128c2d21adec20ef"
+  integrity sha512-+3WQYWXYbqfr0veqoOS5ll0bdV6FFGNG+b6uIyhQJvgt4h2z0bhuvwtO3G5TwlmTdNN2whINgJEr2cgqFkSSYw==
   dependencies:
-    minimatch "^11.0.27"
+    minimatch "^11.0.28"
     path-scurry "^4.1.6"
 
 globalthis@^1.0.4:
@@ -1572,10 +1572,10 @@ minimatch@^10.0.1, minimatch@^10.1.1:
   dependencies:
     brace-expansion "^5.0.2"
 
-minimatch@^11.0.27:
-  version "11.0.30"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.30.tgz#fc3c690b9071ef321f575a4abf7f2b5e0b3e27e6"
-  integrity sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==
+minimatch@^11.0.28:
+  version "11.0.31"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.31.tgz#0ed6471cfdd89d4ea5cf999582a5f8fc65d6ca76"
+  integrity sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.14"
     brace-expansion "^5.1.6"
